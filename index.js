@@ -9,7 +9,7 @@ function makeid(length) {
 }
 
 document.getElementById("shareButton").addEventListener("click", ()=>{
-    navigator.clipboard.writeText(`https://smots.gay/tracking?sm=${makeid(16)}`);
+    navigator.clipboard.writeText(`https://tracking.smots.gay?sm=${makeid(16)}`);
     showPopup();
 });
 
