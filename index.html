@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <meta property="og:title" content="smots tracking">
+        <meta property="og:description" content="smots tracking">
+        <meta property="og:url" content="https://smots.gay/tracking">
+        <meta property="og:image" content="https://smots.gay/tracking/icon.png">
+        <meta name="twitter:card" content="summary_large_image">
+
+        <title>smots tracking</title>
+        <style>
+            @font-face {
+                font-family: "Renogare";
+                src: url("Renogare.ttf");
+            }
+
+            html, body {
+                margin: 0;
+                height: 100%;
+                overflow: hidden;
+            }
+
+            body {
+                background-color: #FFFFCC;
+                color: white;
+                text-align: center;
+                font-family: "Renogare", monospace;
+            }
+
+            .container {
+                position: absolute;
+                display: grid;
+                place-items: center;
+                width: 100%;
+                height: 100%;
+            }
+
+            #shareButton {
+                background-color: #df86da;
+                border: none;
+                color: white;
+                /* -webkit-text-stroke: 2px black; */
+                filter: drop-shadow(-1px 1px 0.75rem black);
+                padding: 15px 32px;
+                text-align: center;
+                text-decoration: none;
+                display: inline-block;
+                font-size: 50px;
+                cursor: pointer;
+                border-radius: 2em;
+            }
+
+
+            @keyframes bgScroll {
+                0% {
+                    background-position : 0px 0px
+                }
+                100% {
+                    background-position : 127% 0px
+                }
+            }
+
+            body {
+                display:block;
+                width:100vw;
+                height:100vh;
+                background: linear-gradient( rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1) ), url('n-07.png');
+                animation: bgScroll 240s linear infinite;
+            }
+
+            #clipboardPopup {
+                background-color: white;
+                color: black;
+                position: absolute;
+                padding: 15px 32px;
+                border-radius: 0.5em;
+                left: 10px;
+                transform: translate(0px, -200%);
+
+                transition: transform 0.3s ease-in;
+            }
+            #clipboardPopup.anim {
+                transform: translate(0px, 15%);
+
+                transition: transform 0.3s ease-out;
+            }
+        </style>
+        <script src="index.js" defer="true"></script>
+        <link rel="icon" type="image/png" href="icon.png">
+    </head>
+    <body>
+        <div id="clipboardPopup">Link copied to clipboard</div>
+        <div class="container">
+            <button id="shareButton">
+                Share
+            </button>
+        </div>
+    </body>
+</html>
